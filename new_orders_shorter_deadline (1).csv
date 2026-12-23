@@ -1,0 +1,6 @@
+id,distance_km,promised_minutes,items,weather_alert,carrier
+8101,16,90,2,0,Transportadora A
+8102,6,20,1,0,Transportadora A
+8103,,45,5,1,north
+8104,22.5,30,9,0,
+8105,3.2,60,2,0,central
